@@ -123,15 +123,22 @@
             <div class="col-3 col-border d-flex align-items-center justify-content-center p-3 text-center">
                 <img src="img/pabsa.png" class="img-fluid" alt="">
             </div>
+
             <div class="col-6 col-border text-center d-flex flex-column justify-content-center p-2">
                 <h5 class="fw-bold mb-1">LISTA DE VERIFICACIÓN</h5>
                 <h6 class="fw-bold mb-0 text-uppercase small text-muted">Emisión de Dictámenes y Estudios</h6>
             </div>
+
             <div class="col-3 col-border p-2 text-x-small">
+
                 <div class="row g-0"><div class="col-6 fw-bold">Código:</div><div class="col-6 text-end">FO/GP/CP/005/08</div></div>
+
                 <div class="row g-0"><div class="col-6 fw-bold">Versión:</div><div class="col-6 text-end">03</div></div>
+
                 <div class="row g-0"><div class="col-6 fw-bold">Vigencia:</div><div class="col-6 text-end">Abril 2028</div></div>
+
                 <div class="row g-0"><div class="col-6 fw-bold">Página:</div><div class="col-6 text-end">1 de 1</div></div>
+
             </div>
         </div>
 
@@ -166,6 +173,7 @@
                     <div class="col-3 border-end p-2 d-flex align-items-center">
                         Cumplió en tiempo <span class="fw-bold ms-1">(30%)</span>
                     </div>
+
                     <div class="col-3 border-end p-0">
                         <label class="radio-label selected" data-weight="30" data-value="100">
                             <input type="radio" name="r1" value="100" class="eval-radio" checked data-weight="30"> Cumple en el día comprometido
@@ -177,11 +185,13 @@
                             <input type="radio" name="r1" value="60" class="eval-radio" data-weight="30"> Desfase mayor a dos días
                         </label>
                     </div>
+
                     <div class="col-2 border-end text-center">
                         <div class="p-2 border-bottom">100</div>
                         <div class="p-2 border-bottom">80</div>
                         <div class="p-2">60</div>
                     </div>
+
                     <div class="col-2 border-end d-flex align-items-center justify-content-center fw-bold" id="score1">30%</div>
                     <div class="col-2 d-flex align-items-center justify-content-center small" id="puntos1">30</div>
                 </div>
@@ -209,9 +219,11 @@
 
                 <!-- 3. Cumplió medidas de seguridad (30%) -->
                 <div class="row g-0 border-start border-end border-bottom align-items-stretch small">
+
                     <div class="col-3 border-end p-2 d-flex align-items-center">
                         Cumplió medidas de seguridad y bioseguridad <span class="fw-bold ms-1">(30%)</span>
                     </div>
+
                     <div class="col-3 border-end p-0">
                         <label class="radio-label selected" data-weight="30" data-value="100">
                             <input type="radio" name="r3" value="100" class="eval-radio" checked data-weight="30"> Cumple
@@ -220,12 +232,15 @@
                             <input type="radio" name="r3" value="0" class="eval-radio" data-weight="30"> No cumple
                         </label>
                     </div>
+
                     <div class="col-2 border-end text-center">
                         <div class="p-2 border-bottom">100</div>
                         <div class="p-2">0</div>
                     </div>
+
                     <div class="col-2 border-end d-flex align-items-center justify-content-center fw-bold" id="score3">30%</div>
                     <div class="col-2 d-flex align-items-center justify-content-center small" id="puntos3">30</div>
+
                 </div>
 
                 <div class="row g-0 border-start border-end border-bottom bg-light align-items-center">
@@ -237,6 +252,8 @@
             </div>
         </div>
 
+
+
         <div class="mt-2 mb-4">
             <p class="text-x-small fst-italic text-muted">Nota: N/A significa que no aplica para el punto mencionado</p>
         </div>
@@ -247,6 +264,7 @@
         </div>
 
         <div class="row g-2 mb-5 status-row">
+
             <div class="col-4">
                 <div class="border p-2 d-flex align-items-center status-box approved" id="statusAprobado">
                     <i class="fas fa-check-square fa-lg text-success me-2"></i>
@@ -256,6 +274,7 @@
                     </div>
                 </div>
             </div>
+
             <div class="col-4">
                 <div class="border p-2 d-flex align-items-center text-muted status-box conditional" id="statusCondicionado">
                     <i class="far fa-square fa-lg me-2"></i>
@@ -265,6 +284,7 @@
                     </div>
                 </div>
             </div>
+
             <div class="col-4">
                 <div class="border p-2 d-flex align-items-center text-muted status-box failed" id="statusNoAprobado">
                     <i class="far fa-square fa-lg me-2"></i>
@@ -274,19 +294,23 @@
                     </div>
                 </div>
             </div>
+
         </div>
 
         <div class="row mt-5 pt-4 text-center">
+
             <div class="col-6">
                 <div class="border-top border-dark pt-2 mx-4">
                     <p class="mb-0 fw-bold small text-uppercase">Elaboró</p>
                 </div>
             </div>
+
             <div class="col-6">
                 <div class="border-top border-dark pt-2 mx-4">
                     <p class="mb-0 fw-bold small text-uppercase">Firma</p>
                 </div>
             </div>
+
         </div>
 
         <div class="text-center mt-4 no-print">
@@ -300,6 +324,7 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
+    
     const radios = document.querySelectorAll('.eval-radio');
 
     radios.forEach(radio => {
